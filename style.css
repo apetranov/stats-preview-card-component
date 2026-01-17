@@ -60,6 +60,30 @@ body {
     display: none;
 }
 
+.main-info p {
+    color: hsla(0, 0%, 100%, 0.75);
+}
+
+.stats div span {
+    color: hsla(0, 0%, 100%, 0.6);
+}
+
+h1 {
+    font-family: Lexend Deca;
+}
+
+.insights {
+    font-family: Lexend Deca;
+}
+
+p {
+    font-family: Inter; 
+}
+
+span {
+    font-family: Inter;
+}
+
 /* Tablet */
 @media (max-width: 768px) {
     .container {
