@@ -1,0 +1,79 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(233, 47%, 7%);
+    
+}
+
+* {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    color: white;
+    background-color: hsl(244, 37%, 16%);
+    width: 80%;
+}
+
+.desktop-image {
+    flex: 1;
+}
+
+.info {
+    padding: 40px;
+    padding-right: 100px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 60px;
+}
+
+.desktop-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.insights {
+    color: hsl(277, 64%, 61%);
+}
+
+.main-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mobile */
+@media (max-width: 480px) {}
+
+/* Tablet */
+@media (max-width: 768px) {
+}
+
+/* Laptop */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+    .container {
+        width: 70%;
+        max-width: 1200px;
+    }
+}
